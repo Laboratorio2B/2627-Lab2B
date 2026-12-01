@@ -13,33 +13,36 @@ static void termina(const char *messaggio);
 
 
 #if 0
+Commento alla lezione:
+
 Richiamo operatori logici:
   && ||   And e Or logici
+  != e !  Xor e Not logici
 usati per conettere due condizioni nei test (if/while/for etc)
 
 Esempio:
 a=2
 b=9 
-a && b -> true in quanto i valori !=0 sono cinsiderati true
+a && b -> true in quanto i valori !=0 sono considerati true
+
 
 Esistono gli stessi operatori in versione "bitwise"
 
-& | ^ bitwise: and, or, xor bitwise
+& | ^ ~ : and, or, xor, not bitwise
 
 sono simili alle operazioni aritmetiche:
 per calcolare il risultato bisogna considerare 
 la rappresentazione binaria degli operandi ed 
 eseguire le operazioni logiche singolarimente bit a bit:
 
-a =00000011 
-b =00001001
+a =00000011 ->3 
+b =00001001 ->9 
+
 
 a&b -> 00000001
 a|b -> 00001011
-a^b => 00001010
-
-esiste anche il ~ (not bitwise)
-~a = 11111100
+a^b -> 00001010
+~a  -> 11111100
 
 osserviamo che se 
 a=2 e b=9, mentre 
@@ -53,7 +56,7 @@ Gli operatori bitwise sono spesso usati insieme a:
 Esempi:
 
 b = 00001001
-c = b<<3 risulta uguale a 01001000 (equivalenmte a moltiplicare per 2**3 = 8)
+c = b<<3 risulta uguale a 01001000 (equivalente a moltiplicare per 2**3 = 8)
 mentre:
   c>>2 risulta uguale a 00010010
 
@@ -67,6 +70,14 @@ e = 001000....1 (il bit più significativo è 0)
 e>>2 ottengo sempre 00001000...
 
 per questo motivo lo shift destro deve essere usato con molta attenzione
+
+
+Confronto con istruzioni in assembler arm:
+  & | ^ ~ equivalenti a AND ORR EOR MVN
+  << equivalente a LSL in arm
+  >> potrebbe comportarsi come LSR o ASR
+  non esiste equivalente C a ROR
+ 
 #endif
 
 

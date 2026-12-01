@@ -225,7 +225,22 @@ Uso di gdbgui per debugging su sistemi remoti attraverso un browser, visualizzaz
 Implementazione `strtok` in assembler ARM (`tok.s`)
 
 
-**Lezione xx** (11/12/26)
+----
+
+**Lezione 22** (1/12/26)
+
+Implementazione quicksort in C e in assembler (`quicksort.c`, `quicksort.s` e `quicksort2.s`)
+e misura dei tempi di esecuzione con `times(3)` .
+Concetto di compilazione condizionale con `#ifdef` e suo controllo attraverso il makefile.
+Definizione e uso di matrici bidimensionali definite in modo statico (ad esempio `int a[3][5]`) e in modo dinamico come array di righe.
+Lettura e scrittura di file binari in C: funzioni `fread` e `fwrite`; comando `od`.
+
+
+
+---
+
+
+**Lezione 24** (11/12/26)
 
 Seconda prova in itinere su tutti gli argomenti del primo semestre. 
 
@@ -247,12 +262,6 @@ Seconda prova in itinere su tutti gli argomenti del primo semestre.
 
 
 
-**Lezione 16** (14/11/25)
-
-File oggetto (`.o`) e compilazione separata (programma `parole`) 
-Realizzazione della compilazione separata nel makefile. Utilizzo delle variabili 
-`$<`, `$^`, e `$@` nel makefile.
-Implementazione `strtok` in assembler ARM (`tok.s`)
 
 
 ---
