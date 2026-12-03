@@ -233,8 +233,18 @@ Implementazione quicksort in C e in assembler (`quicksort.c`, `quicksort.s` e `q
 e misura dei tempi di esecuzione con `times(3)` .
 Concetto di compilazione condizionale con `#ifdef` e suo controllo attraverso il makefile.
 Definizione e uso di matrici bidimensionali definite in modo statico (ad esempio `int a[3][5]`) e in modo dinamico come array di righe.
-Lettura e scrittura di file binari in C: funzioni `fread` e `fwrite`; comando `od`.
 
+
+
+
+----
+
+**Lezione 23** (4/12/26)
+
+Implementazione quicksort in C e in assembler (`quicksort.c`, `quicksort.s` e `quicksort2.s`)
+e misura dei tempi di esecuzione con `times(3)` .
+Concetto di compilazione condizionale con `#ifdef` e suo controllo attraverso il makefile.
+Definizione e uso di matrici bidimensionali definite in modo statico (ad esempio `int a[3][5]`) e in modo dinamico come array di righe (sorgente `matrice.c` in `02struct`)
 
 
 ---
