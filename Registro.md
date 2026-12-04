@@ -232,7 +232,7 @@ Implementazione `strtok` in assembler ARM (`tok.s`)
 Implementazione quicksort in C e in assembler (`quicksort.c`, `quicksort.s` e `quicksort2.s`)
 e misura dei tempi di esecuzione con `times(3)` .
 Concetto di compilazione condizionale con `#ifdef` e suo controllo attraverso il makefile.
-Definizione e uso di matrici bidimensionali definite in modo statico (ad esempio `int a[3][5]`) e in modo dinamico come array di righe.
+Definizione e uso di matrici bidimensionali definite in modo statico (ad esempio `int a[3][5]`) e in modo dinamico come array di righe  (sorgente `matrice.c` in `02struct`).
 
 
 
@@ -241,10 +241,11 @@ Definizione e uso di matrici bidimensionali definite in modo statico (ad esempio
 
 **Lezione 23** (4/12/26)
 
-Implementazione quicksort in C e in assembler (`quicksort.c`, `quicksort.s` e `quicksort2.s`)
-e misura dei tempi di esecuzione con `times(3)` .
-Concetto di compilazione condizionale con `#ifdef` e suo controllo attraverso il makefile.
-Definizione e uso di matrici bidimensionali definite in modo statico (ad esempio `int a[3][5]`) e in modo dinamico come array di righe (sorgente `matrice.c` in `02struct`)
+
+Inizializzazione di array e struct (`inizializzazioni.c`).
+Scrittura e lettura di file binari con `fread` e `fwrite` (`scrivi_primi_bin`, `leggi_bin`)
+System call vs Library functions `read/write` vs `fread/fwrite` (`write_speed.c`).
+
 
 
 ---

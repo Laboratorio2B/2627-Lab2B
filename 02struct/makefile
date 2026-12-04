@@ -6,9 +6,12 @@ CC=gcc
 CFLAGS=-std=c11 -Wall -O -g
 LDLIBS=-lm
 
+# definizione di un elenco di eseguibili
+EXECS = demo_abr demo_statiche demo_parole scrivi_primi_bin leggi_bin write_speed inizializzazioni
+
 # primo target del file eseguito se si
 # invoca "make" senza argomenti
-all: demo_abr demo_statiche demo_parole
+all: $(EXECS)
 
 	
 # fino ad oggi abbiamo usato questa regola implicita
@@ -16,7 +19,7 @@ all: demo_abr demo_statiche demo_parole
 xxxx: xxxx.c
 	$(CC) xxxx.c $(CFLAGS) -o xxxx
 	
-# ora inizieremo a scrivere noi delel regole
+# ora inizieremo a scrivere noi delle regole
 # per svolgere compiti più complessi	
 	
 # regola per ottenere l'eseguibile demo_abr da abr_capitali.c
